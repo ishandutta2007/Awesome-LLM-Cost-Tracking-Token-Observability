@@ -103,6 +103,8 @@ Free and open-source software (FOSS) token trackers, self-hosted LLM observabili
 * **[genai-prices (Pydantic)](https://github.com/pydantic/genai-prices)** [![GitHub_Stars](https://img.shields.io/github/stars/pydantic/genai-prices?style=social&color=white)](https://github.com/pydantic/genai-prices/stargazers) - Community-maintained open-source pricing database and parser for accurate token cost calculations across foundation models.
 * **[Anthropic Tokenizer TS](https://github.com/anthropics/anthropic-tokenizer-typescript)** [![GitHub_Stars](https://img.shields.io/github/stars/anthropics/anthropic-tokenizer-typescript?style=social&color=white)](https://github.com/anthropics/anthropic-tokenizer-typescript/stargazers) - Official TypeScript token counter for Anthropic Claude models to predict context window consumption and token expenditure.
 
+* **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** [![GitHub_Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social&color=white)](https://github.com/aaqilmohamedkt/claude-limit-saver/stargazers) - Zero-dependency Rust CLI that locally estimates tokens before sending, compresses prompts/context, and tracks model-aware usage budgets so Claude limits last longer; deterministic heuristics, no network or API key, MIT.
+
 ### 📡 OpenTelemetry GenAI Instrumentation
 
 * **[OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry)** [![GitHub_Stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers) - Open-source OpenTelemetry extensions providing instant token usage, cost, and trace visibility into Datadog, Honeycomb, Dynatrace, and New Relic.
